@@ -1,0 +1,425 @@
+
+*** Running vivado
+    with args -log Interface.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source Interface.tcl
+
+
+
+****** Vivado v2024.2 (64-bit)
+  **** SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+  **** IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+  **** SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+  **** Start of session at: Sat Jul 19 19:15:43 2025
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source Interface.tcl -notrace
+Command: read_checkpoint -auto_incremental -incremental C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/utils_1/imports/synth_1/Interface.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/utils_1/imports/synth_1/Interface.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top Interface -part xc7a35tcpg236-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Device 21-403] Loading part xc7a35tcpg236-1
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 7704
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 955.074 ; gain = 466.316
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'Interface' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/Interface.vhd:31]
+INFO: [Synth 8-3491] module 'Debouncer' declared at 'C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/Debouncer.vhd:4' bound to instance 'DBC_1' of component 'Debouncer' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/Interface.vhd:87]
+INFO: [Synth 8-638] synthesizing module 'Debouncer' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/Debouncer.vhd:12]
+INFO: [Synth 8-3491] module 'freq_divider' declared at 'C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/freqdivider.vhd:6' bound to instance 'FREQ' of component 'freq_divider' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/Debouncer.vhd:25]
+INFO: [Synth 8-638] synthesizing module 'freq_divider' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/freqdivider.vhd:13]
+INFO: [Synth 8-256] done synthesizing module 'freq_divider' (0#1) [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/freqdivider.vhd:13]
+INFO: [Synth 8-256] done synthesizing module 'Debouncer' (0#1) [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/Debouncer.vhd:12]
+INFO: [Synth 8-3491] module 'Debouncer' declared at 'C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/Debouncer.vhd:4' bound to instance 'DBC_2' of component 'Debouncer' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/Interface.vhd:94]
+INFO: [Synth 8-3491] module 'Debouncer' declared at 'C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/Debouncer.vhd:4' bound to instance 'DBC_3' of component 'Debouncer' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/Interface.vhd:101]
+INFO: [Synth 8-3491] module 'freq_divider' declared at 'C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/freqdivider.vhd:6' bound to instance 'FREQDIV' of component 'freq_divider' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/Interface.vhd:108]
+INFO: [Synth 8-3491] module 'ATM' declared at 'C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/atm.vhd:4' bound to instance 'ATM_1' of component 'ATM' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/Interface.vhd:114]
+INFO: [Synth 8-638] synthesizing module 'ATM' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/atm.vhd:30]
+INFO: [Synth 8-3491] module 'CommandUnit' declared at 'C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/CommandUnit.vhd:4' bound to instance 'COMMAND_U' of component 'CommandUnit' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/atm.vhd:222]
+INFO: [Synth 8-638] synthesizing module 'CommandUnit' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/CommandUnit.vhd:39]
+INFO: [Synth 8-256] done synthesizing module 'CommandUnit' (0#1) [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/CommandUnit.vhd:39]
+INFO: [Synth 8-3491] module 'PinMemory' declared at 'C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/PinMemory.vhd:6' bound to instance 'PIN_M' of component 'PinMemory' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/atm.vhd:250]
+INFO: [Synth 8-638] synthesizing module 'PinMemory' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/PinMemory.vhd:15]
+INFO: [Synth 8-256] done synthesizing module 'PinMemory' (0#1) [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/PinMemory.vhd:15]
+INFO: [Synth 8-3491] module 'BlocVerificarePIN2' declared at 'C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/BlocVerificarePin.vhd:4' bound to instance 'VERIFPIN' of component 'BlocVerificarePIN2' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/atm.vhd:259]
+INFO: [Synth 8-638] synthesizing module 'BlocVerificarePIN2' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/BlocVerificarePin.vhd:18]
+INFO: [Synth 8-3491] module 'DigitReader' declared at 'C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/DigitReader.vhd:4' bound to instance 'DR_1' of component 'DigitReader' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/BlocVerificarePin.vhd:56]
+INFO: [Synth 8-638] synthesizing module 'DigitReader' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/DigitReader.vhd:14]
+INFO: [Synth 8-3491] module 'Modulo4Counter' declared at 'C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/CounterModulo4.vhd:5' bound to instance 'C4_1' of component 'Modulo4Counter' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/DigitReader.vhd:51]
+INFO: [Synth 8-638] synthesizing module 'Modulo4Counter' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/CounterModulo4.vhd:14]
+INFO: [Synth 8-256] done synthesizing module 'Modulo4Counter' (0#1) [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/CounterModulo4.vhd:14]
+INFO: [Synth 8-3491] module 'dmux21_2bits' declared at 'C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/Dmux21_2bits.vhd:4' bound to instance 'DMUX_1' of component 'dmux21_2bits' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/DigitReader.vhd:58]
+INFO: [Synth 8-638] synthesizing module 'dmux21_2bits' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/Dmux21_2bits.vhd:15]
+INFO: [Synth 8-256] done synthesizing module 'dmux21_2bits' (0#1) [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/Dmux21_2bits.vhd:15]
+INFO: [Synth 8-3491] module 'Modulo10Counter' declared at 'C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/countermodulo10.vhd:5' bound to instance 'C10_1' of component 'Modulo10Counter' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/DigitReader.vhd:68]
+INFO: [Synth 8-638] synthesizing module 'Modulo10Counter' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/countermodulo10.vhd:14]
+INFO: [Synth 8-256] done synthesizing module 'Modulo10Counter' (0#1) [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/countermodulo10.vhd:14]
+INFO: [Synth 8-3491] module 'Modulo10Counter' declared at 'C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/countermodulo10.vhd:5' bound to instance 'C10_2' of component 'Modulo10Counter' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/DigitReader.vhd:76]
+INFO: [Synth 8-3491] module 'Modulo10Counter' declared at 'C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/countermodulo10.vhd:5' bound to instance 'C10_3' of component 'Modulo10Counter' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/DigitReader.vhd:84]
+INFO: [Synth 8-3491] module 'Modulo10Counter' declared at 'C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/countermodulo10.vhd:5' bound to instance 'C10_4' of component 'Modulo10Counter' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/DigitReader.vhd:92]
+INFO: [Synth 8-256] done synthesizing module 'DigitReader' (0#1) [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/DigitReader.vhd:14]
+INFO: [Synth 8-3491] module 'comparator16bit' declared at 'C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/Comparator16bit.vhd:4' bound to instance 'CMP_1' of component 'comparator16bit' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/BlocVerificarePin.vhd:65]
+INFO: [Synth 8-638] synthesizing module 'comparator16bit' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/Comparator16bit.vhd:12]
+INFO: [Synth 8-256] done synthesizing module 'comparator16bit' (0#1) [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/Comparator16bit.vhd:12]
+INFO: [Synth 8-3491] module 'Modulo4Counter' declared at 'C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/CounterModulo4.vhd:5' bound to instance 'C4_2' of component 'Modulo4Counter' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/BlocVerificarePin.vhd:72]
+INFO: [Synth 8-256] done synthesizing module 'BlocVerificarePIN2' (0#1) [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/BlocVerificarePin.vhd:18]
+INFO: [Synth 8-3491] module 'BlocDepunereSold' declared at 'C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/new/BlocDepunereSold.vhd:5' bound to instance 'DEPSOL' of component 'BlocDepunereSold' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/atm.vhd:272]
+INFO: [Synth 8-638] synthesizing module 'BlocDepunereSold' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/new/BlocDepunereSold.vhd:16]
+INFO: [Synth 8-3491] module 'DigitReader' declared at 'C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/DigitReader.vhd:4' bound to instance 'DR' of component 'DigitReader' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/new/BlocDepunereSold.vhd:34]
+INFO: [Synth 8-256] done synthesizing module 'BlocDepunereSold' (0#1) [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/new/BlocDepunereSold.vhd:16]
+INFO: [Synth 8-3491] module 'RetragereExacta' declared at 'C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/BlocRetragereExacta.vhd:4' bound to instance 'RETREX' of component 'RetragereExacta' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/atm.vhd:282]
+INFO: [Synth 8-638] synthesizing module 'RetragereExacta' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/BlocRetragereExacta.vhd:16]
+INFO: [Synth 8-3491] module 'DigitReader' declared at 'C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/DigitReader.vhd:4' bound to instance 'DR_2' of component 'DigitReader' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/BlocRetragereExacta.vhd:43]
+INFO: [Synth 8-3491] module 'SumComparator' declared at 'C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/sumcomparator.vhd:4' bound to instance 'SC_2' of component 'SumComparator' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/BlocRetragereExacta.vhd:52]
+INFO: [Synth 8-638] synthesizing module 'SumComparator' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/sumcomparator.vhd:12]
+INFO: [Synth 8-256] done synthesizing module 'SumComparator' (0#1) [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/sumcomparator.vhd:12]
+INFO: [Synth 8-256] done synthesizing module 'RetragereExacta' (0#1) [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/BlocRetragereExacta.vhd:16]
+INFO: [Synth 8-3491] module 'SumToBeExtracted3' declared at 'C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/SumToBeExtracted.vhd:4' bound to instance 'SUMTOBE' of component 'SumToBeExtracted3' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/atm.vhd:293]
+INFO: [Synth 8-638] synthesizing module 'SumToBeExtracted3' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/SumToBeExtracted.vhd:12]
+INFO: [Synth 8-256] done synthesizing module 'SumToBeExtracted3' (0#1) [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/SumToBeExtracted.vhd:12]
+INFO: [Synth 8-3491] module 'comparator1000' declared at 'C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/comparator1000.vhd:4' bound to instance 'CMP1000' of component 'comparator1000' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/atm.vhd:300]
+INFO: [Synth 8-638] synthesizing module 'comparator1000' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/comparator1000.vhd:11]
+INFO: [Synth 8-256] done synthesizing module 'comparator1000' (0#1) [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/comparator1000.vhd:11]
+INFO: [Synth 8-3491] module 'BlocEliberareNumerar' declared at 'C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/BlocEliberareNumerar.vhd:5' bound to instance 'ELIBNUM' of component 'BlocEliberareNumerar' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/atm.vhd:308]
+INFO: [Synth 8-638] synthesizing module 'BlocEliberareNumerar' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/BlocEliberareNumerar.vhd:19]
+INFO: [Synth 8-3491] module 'BancnotesVerifier' declared at 'C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/BancnotesVerifier.vhd:5' bound to instance 'BNCVERIF' of component 'BancnotesVerifier' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/BlocEliberareNumerar.vhd:49]
+INFO: [Synth 8-638] synthesizing module 'BancnotesVerifier' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/BancnotesVerifier.vhd:14]
+INFO: [Synth 8-3491] module 'bcd_adder' declared at 'C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/bcd_adder.vhd:5' bound to instance 'ADD_BCD1' of component 'bcd_adder' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/BancnotesVerifier.vhd:79]
+INFO: [Synth 8-638] synthesizing module 'bcd_adder' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/bcd_adder.vhd:13]
+INFO: [Synth 8-3491] module 'bcd_adder_digit' declared at 'C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/bcd_adder_digit.vhd:5' bound to instance 'BCDADD1' of component 'bcd_adder_digit' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/bcd_adder.vhd:29]
+INFO: [Synth 8-638] synthesizing module 'bcd_adder_digit' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/bcd_adder_digit.vhd:15]
+INFO: [Synth 8-256] done synthesizing module 'bcd_adder_digit' (0#1) [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/bcd_adder_digit.vhd:15]
+INFO: [Synth 8-3491] module 'bcd_adder_digit' declared at 'C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/bcd_adder_digit.vhd:5' bound to instance 'BCDADD2' of component 'bcd_adder_digit' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/bcd_adder.vhd:38]
+INFO: [Synth 8-3491] module 'bcd_adder_digit' declared at 'C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/bcd_adder_digit.vhd:5' bound to instance 'BCDADD3' of component 'bcd_adder_digit' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/bcd_adder.vhd:47]
+INFO: [Synth 8-3491] module 'bcd_adder_digit' declared at 'C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/bcd_adder_digit.vhd:5' bound to instance 'BCDADD4' of component 'bcd_adder_digit' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/bcd_adder.vhd:56]
+INFO: [Synth 8-256] done synthesizing module 'bcd_adder' (0#1) [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/bcd_adder.vhd:13]
+INFO: [Synth 8-3491] module 'bcd_substractor_2digits' declared at 'C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/bcd_substractor_2digits.vhd:4' bound to instance 'SUB_BCD1' of component 'bcd_substractor_2digits' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/BancnotesVerifier.vhd:85]
+INFO: [Synth 8-638] synthesizing module 'bcd_substractor_2digits' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/bcd_substractor_2digits.vhd:12]
+INFO: [Synth 8-3491] module 'bcd_substractor_digit' declared at 'C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/bcd_substractor_digit.vhd:5' bound to instance 'BCD5' of component 'bcd_substractor_digit' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/bcd_substractor_2digits.vhd:27]
+INFO: [Synth 8-638] synthesizing module 'bcd_substractor_digit' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/bcd_substractor_digit.vhd:15]
+INFO: [Synth 8-256] done synthesizing module 'bcd_substractor_digit' (0#1) [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/bcd_substractor_digit.vhd:15]
+INFO: [Synth 8-3491] module 'bcd_substractor_digit' declared at 'C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/bcd_substractor_digit.vhd:5' bound to instance 'BCD6' of component 'bcd_substractor_digit' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/bcd_substractor_2digits.vhd:36]
+INFO: [Synth 8-256] done synthesizing module 'bcd_substractor_2digits' (0#1) [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/bcd_substractor_2digits.vhd:12]
+INFO: [Synth 8-3491] module 'MagazieBancnote' declared at 'C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/MagazieBancnote.vhd:6' bound to instance 'MAGAZIE' of component 'MagazieBancnote' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/BancnotesVerifier.vhd:92]
+INFO: [Synth 8-638] synthesizing module 'MagazieBancnote' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/MagazieBancnote.vhd:16]
+INFO: [Synth 8-256] done synthesizing module 'MagazieBancnote' (0#1) [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/MagazieBancnote.vhd:16]
+INFO: [Synth 8-3491] module 'BancnotesNeeded' declared at 'C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/BancnotesNeeded.vhd:6' bound to instance 'BANKNEEDED' of component 'BancnotesNeeded' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/BancnotesVerifier.vhd:101]
+INFO: [Synth 8-638] synthesizing module 'BancnotesNeeded' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/BancnotesNeeded.vhd:16]
+INFO: [Synth 8-256] done synthesizing module 'BancnotesNeeded' (0#1) [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/BancnotesNeeded.vhd:16]
+INFO: [Synth 8-256] done synthesizing module 'BancnotesVerifier' (0#1) [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/BancnotesVerifier.vhd:14]
+INFO: [Synth 8-3491] module 'bcd_substractor' declared at 'C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/bcd_substractor.vhd:4' bound to instance 'BCDSUB' of component 'bcd_substractor' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/BlocEliberareNumerar.vhd:58]
+INFO: [Synth 8-638] synthesizing module 'bcd_substractor' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/bcd_substractor.vhd:12]
+INFO: [Synth 8-3491] module 'bcd_substractor_digit' declared at 'C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/bcd_substractor_digit.vhd:5' bound to instance 'BCD1' of component 'bcd_substractor_digit' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/bcd_substractor.vhd:27]
+INFO: [Synth 8-3491] module 'bcd_substractor_digit' declared at 'C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/bcd_substractor_digit.vhd:5' bound to instance 'BCD2' of component 'bcd_substractor_digit' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/bcd_substractor.vhd:36]
+INFO: [Synth 8-3491] module 'bcd_substractor_digit' declared at 'C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/bcd_substractor_digit.vhd:5' bound to instance 'BCD3' of component 'bcd_substractor_digit' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/bcd_substractor.vhd:45]
+INFO: [Synth 8-3491] module 'bcd_substractor_digit' declared at 'C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/bcd_substractor_digit.vhd:5' bound to instance 'BCD4' of component 'bcd_substractor_digit' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/bcd_substractor.vhd:54]
+INFO: [Synth 8-256] done synthesizing module 'bcd_substractor' (0#1) [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/bcd_substractor.vhd:12]
+INFO: [Synth 8-256] done synthesizing module 'BlocEliberareNumerar' (0#1) [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/BlocEliberareNumerar.vhd:19]
+INFO: [Synth 8-3491] module 'BlocAdaugareNumerar' declared at 'C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/new/BlocAdaugareSold.vhd:3' bound to instance 'ADAUNUM' of component 'BlocAdaugareNumerar' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/atm.vhd:318]
+INFO: [Synth 8-638] synthesizing module 'BlocAdaugareNumerar' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/new/BlocAdaugareSold.vhd:13]
+INFO: [Synth 8-3491] module 'bcd_adder' declared at 'C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/bcd_adder.vhd:5' bound to instance 'BCDADD' of component 'bcd_adder' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/new/BlocAdaugareSold.vhd:22]
+INFO: [Synth 8-256] done synthesizing module 'BlocAdaugareNumerar' (0#1) [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/new/BlocAdaugareSold.vhd:13]
+INFO: [Synth 8-3491] module 'MoneyMemory' declared at 'C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/MoneyMemory.vhd:6' bound to instance 'MON_M' of component 'MoneyMemory' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/atm.vhd:335]
+INFO: [Synth 8-638] synthesizing module 'MoneyMemory' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/MoneyMemory.vhd:15]
+INFO: [Synth 8-256] done synthesizing module 'MoneyMemory' (0#1) [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/MoneyMemory.vhd:15]
+INFO: [Synth 8-3491] module 'BlocSchimbarePin' declared at 'C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/BlocSchimbarePin.vhd:4' bound to instance 'SCHPIN' of component 'BlocSchimbarePin' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/atm.vhd:344]
+INFO: [Synth 8-638] synthesizing module 'BlocSchimbarePin' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/BlocSchimbarePin.vhd:14]
+INFO: [Synth 8-3491] module 'DigitReader' declared at 'C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/DigitReader.vhd:4' bound to instance 'DR' of component 'DigitReader' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/BlocSchimbarePin.vhd:30]
+INFO: [Synth 8-256] done synthesizing module 'BlocSchimbarePin' (0#1) [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/BlocSchimbarePin.vhd:14]
+INFO: [Synth 8-3491] module 'BlocDisplay' declared at 'C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/BlocDisplay.vhd:4' bound to instance 'DSPL' of component 'BlocDisplay' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/atm.vhd:354]
+INFO: [Synth 8-638] synthesizing module 'BlocDisplay' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/BlocDisplay.vhd:19]
+INFO: [Synth 8-256] done synthesizing module 'BlocDisplay' (0#1) [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/BlocDisplay.vhd:19]
+INFO: [Synth 8-256] done synthesizing module 'ATM' (0#1) [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/atm.vhd:30]
+INFO: [Synth 8-3491] module 'x7seg' declared at 'C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/segment7.vhd:5' bound to instance 'SEGM' of component 'x7seg' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/Interface.vhd:137]
+INFO: [Synth 8-638] synthesizing module 'x7seg' [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/segment7.vhd:14]
+INFO: [Synth 8-256] done synthesizing module 'x7seg' (0#1) [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/segment7.vhd:14]
+INFO: [Synth 8-256] done synthesizing module 'Interface' (0#1) [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/Interface.vhd:31]
+WARNING: [Synth 8-3848] Net AdaugareNumerar in module/entity Interface does not have driver. [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/sources_1/imports/ATM/Interface.vhd:19]
+WARNING: [Synth 8-7129] Port CLK in module BlocAdaugareNumerar is either unconnected or has no load
+WARNING: [Synth 8-7129] Port AdaugareNumerar in module Interface is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 1065.914 ; gain = 577.156
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 1065.914 ; gain = 577.156
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 1065.914 ; gain = 577.156
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.006 . Memory (MB): peak = 1065.914 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/constrs_1/imports/ATM-master/Basys3_Master.xdc]
+Finished Parsing XDC File [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/constrs_1/imports/ATM-master/Basys3_Master.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.srcs/constrs_1/imports/ATM-master/Basys3_Master.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/Interface_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/Interface_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1163.973 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 1163.973 ; gain = 0.000
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 1163.973 ; gain = 675.215
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a35tcpg236-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 1163.973 ; gain = 675.215
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 1163.973 ; gain = 675.215
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'next_state_reg' in module 'CommandUnit'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                 standby |                    0000000000001 |                             0000
+          verificarepins |                    0000000000010 |                             0001
+              cardblocat |                    0000000000100 |                             0010
+     selectareoperatiune |                    0000000001000 |                             0011
+           depuneresolds |                    0000000010000 |                             0100
+        adaugarenumerars |                    0000000100000 |                             1010
+        retragereexactas |                    0000001000000 |                             0101
+             eroaresolds |                    0000010000000 |                             1001
+       eliberarenumerars |                    0000100000000 |                             1011
+          interogaresold |                    0001000000000 |                             0110
+           schimbarepins |                    0010000000000 |                             0111
+             pinschimbat |                    0100000000000 |                             1000
+          scoateticardul |                    1000000000000 |                             1100
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'next_state_reg' using encoding 'one-hot' in module 'CommandUnit'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:11 ; elapsed = 00:00:13 . Memory (MB): peak = 1163.973 ; gain = 675.215
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   19 Bit       Adders := 4     
+	   2 Input    8 Bit       Adders := 1     
+	   2 Input    4 Bit       Adders := 52    
+	   3 Input    4 Bit       Adders := 14    
+	   4 Input    4 Bit       Adders := 6     
+	   2 Input    3 Bit       Adders := 1     
+	   2 Input    2 Bit       Adders := 5     
++---Registers : 
+	               19 Bit    Registers := 4     
+	               16 Bit    Registers := 4     
+	                8 Bit    Registers := 1     
+	                4 Bit    Registers := 16    
+	                3 Bit    Registers := 4     
+	                2 Bit    Registers := 5     
+	                1 Bit    Registers := 7     
++---Muxes : 
+	   2 Input   16 Bit        Muxes := 4     
+	  13 Input   13 Bit        Muxes := 1     
+	   2 Input   13 Bit        Muxes := 13    
+	   8 Input   11 Bit        Muxes := 1     
+	   2 Input    8 Bit        Muxes := 1     
+	   2 Input    4 Bit        Muxes := 55    
+	   4 Input    4 Bit        Muxes := 1     
+	   8 Input    3 Bit        Muxes := 2     
+	   2 Input    3 Bit        Muxes := 1     
+	   2 Input    2 Bit        Muxes := 12    
+	   4 Input    2 Bit        Muxes := 8     
+	   2 Input    1 Bit        Muxes := 6     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 90 (col length:60)
+BRAMs: 100 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+WARNING: [Synth 8-7129] Port CLK in module BlocAdaugareNumerar is either unconnected or has no load
+WARNING: [Synth 8-7129] Port AdaugareNumerar in module Interface is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:15 ; elapsed = 00:00:17 . Memory (MB): peak = 1173.809 ; gain = 685.051
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Distributed RAM: Preliminary Mapping Report (see note below)
++------------+-----------------------------------------------+-----------+----------------------+----------------+
+|Module Name | RTL Object                                    | Inference | Size (Depth x Width) | Primitives     | 
++------------+-----------------------------------------------+-----------+----------------------+----------------+
+|Interface   | ATM_1/ELIBNUM/BNCVERIF/BANKNEEDED/content_reg | Implied   | 8 x 8                | RAM16X1S x 8   | 
+|Interface   | ATM_1/ELIBNUM/BNCVERIF/MAGAZIE/content_reg    | Implied   | 8 x 8                | RAM16X1S x 8   | 
+|Interface   | ATM_1/PIN_M/content_reg                       | Implied   | 8 x 16               | RAM16X1S x 16  | 
+|Interface   | ATM_1/MON_M/content_reg                       | Implied   | 8 x 16               | RAM16X1S x 16  | 
++------------+-----------------------------------------------+-----------+----------------------+----------------+
+
+Note: The table above is a preliminary report that shows the Distributed RAMs at the current stage of the synthesis flow. Some Distributed RAMs may be reimplemented as non Distributed RAM primitives later in the synthesis flow. Multiple instantiated RAMs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:20 ; elapsed = 00:00:22 . Memory (MB): peak = 1269.383 ; gain = 780.625
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:20 ; elapsed = 00:00:22 . Memory (MB): peak = 1289.121 ; gain = 800.363
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Distributed RAM: Final Mapping Report
++------------+-----------------------------------------------+-----------+----------------------+----------------+
+|Module Name | RTL Object                                    | Inference | Size (Depth x Width) | Primitives     | 
++------------+-----------------------------------------------+-----------+----------------------+----------------+
+|Interface   | ATM_1/ELIBNUM/BNCVERIF/BANKNEEDED/content_reg | Implied   | 8 x 8                | RAM16X1S x 8   | 
+|Interface   | ATM_1/ELIBNUM/BNCVERIF/MAGAZIE/content_reg    | Implied   | 8 x 8                | RAM16X1S x 8   | 
+|Interface   | ATM_1/PIN_M/content_reg                       | Implied   | 8 x 16               | RAM16X1S x 16  | 
+|Interface   | ATM_1/MON_M/content_reg                       | Implied   | 8 x 16               | RAM16X1S x 16  | 
++------------+-----------------------------------------------+-----------+----------------------+----------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:20 ; elapsed = 00:00:22 . Memory (MB): peak = 1296.555 ; gain = 807.797
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:22 ; elapsed = 00:00:25 . Memory (MB): peak = 1494.875 ; gain = 1006.117
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:22 ; elapsed = 00:00:25 . Memory (MB): peak = 1494.875 ; gain = 1006.117
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:22 ; elapsed = 00:00:25 . Memory (MB): peak = 1494.875 ; gain = 1006.117
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:22 ; elapsed = 00:00:25 . Memory (MB): peak = 1494.875 ; gain = 1006.117
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:22 ; elapsed = 00:00:25 . Memory (MB): peak = 1494.875 ; gain = 1006.117
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:22 ; elapsed = 00:00:25 . Memory (MB): peak = 1494.875 ; gain = 1006.117
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+---------+------+
+|      |Cell     |Count |
++------+---------+------+
+|1     |BUFG     |     2|
+|2     |CARRY4   |    31|
+|3     |LUT1     |    32|
+|4     |LUT2     |    35|
+|5     |LUT3     |    53|
+|6     |LUT4     |    62|
+|7     |LUT5     |   172|
+|8     |LUT6     |   143|
+|9     |MUXF7    |     7|
+|10    |RAM16X1S |    48|
+|11    |FDCE     |   135|
+|12    |FDPE     |     1|
+|13    |FDRE     |   137|
+|14    |IBUF     |    13|
+|15    |OBUF     |    21|
+|16    |OBUFT    |     1|
++------+---------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:22 ; elapsed = 00:00:25 . Memory (MB): peak = 1494.875 ; gain = 1006.117
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 3 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:17 ; elapsed = 00:00:23 . Memory (MB): peak = 1494.875 ; gain = 908.059
+Synthesis Optimization Complete : Time (s): cpu = 00:00:23 ; elapsed = 00:00:25 . Memory (MB): peak = 1494.875 ; gain = 1006.117
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.006 . Memory (MB): peak = 1495.070 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 86 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1498.066 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 48 instances were transformed.
+  RAM16X1S => RAM32X1S (RAMS32): 48 instances
+
+Synth Design complete | Checksum: c75673ad
+INFO: [Common 17-83] Releasing license: Synthesis
+134 Infos, 6 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:26 ; elapsed = 00:00:46 . Memory (MB): peak = 1498.066 ; gain = 1201.332
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 1498.066 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.runs/synth_1/Interface.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file Interface_utilization_synth.rpt -pb Interface_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Sat Jul 19 19:16:41 2025...

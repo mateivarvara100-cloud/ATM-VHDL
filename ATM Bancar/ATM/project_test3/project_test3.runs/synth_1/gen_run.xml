@@ -1,0 +1,301 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="synth_1" LaunchPart="xc7a35tcpg236-1" LaunchTime="1752941738" LaunchIncrCheckpoint="$PSRCDIR/utils_1/imports/synth_1/Interface.dcp">
+  <File Type="REPORTS-TCL" Name="Interface_reports.tcl"/>
+  <File Type="RDS-UTIL" Name="Interface_utilization_synth.rpt"/>
+  <File Type="RDS-UTIL-PB" Name="Interface_utilization_synth.pb"/>
+  <File Type="PA-TCL" Name="Interface.tcl"/>
+  <File Type="RDS-RDS" Name="Interface.vds"/>
+  <File Type="RDS-DCP" Name="Interface.dcp"/>
+  <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
+    <Filter Type="Srcs"/>
+    <File Path="$PSRCDIR/sources_1/imports/ATM/BancnotesNeeded.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../HP/OneDrive/Desktop/ATM-master/ATM-master/ATM/BancnotesNeeded.vhd"/>
+        <Attr Name="ImportTime" Val="1747756194"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/ATM/BancnotesVerifier.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../HP/OneDrive/Desktop/ATM-master/ATM-master/ATM/BancnotesVerifier.vhd"/>
+        <Attr Name="ImportTime" Val="1747756194"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/BlocAdaugareSold.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/BlocDepunereSold.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/ATM/BlocDisplay.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../HP/OneDrive/Desktop/ATM-master/ATM-master/ATM/BlocDisplay.vhd"/>
+        <Attr Name="ImportTime" Val="1747756194"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/ATM/BlocEliberareNumerar.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../HP/OneDrive/Desktop/ATM-master/ATM-master/ATM/BlocEliberareNumerar.vhd"/>
+        <Attr Name="ImportTime" Val="1747756194"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/ATM/BlocRetragereExacta.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../HP/OneDrive/Desktop/ATM-master/ATM-master/ATM/BlocRetragereExacta.vhd"/>
+        <Attr Name="ImportTime" Val="1747756195"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/ATM/BlocSchimbarePin.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../HP/OneDrive/Desktop/ATM-master/ATM-master/ATM/BlocSchimbarePin.vhd"/>
+        <Attr Name="ImportTime" Val="1747756195"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/ATM/BlocVerificarePin.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../HP/OneDrive/Desktop/ATM-master/ATM-master/ATM/BlocVerificarePin.vhd"/>
+        <Attr Name="ImportTime" Val="1747756195"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/ATM/CommandUnit.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../HP/OneDrive/Desktop/ATM-master/ATM-master/ATM/CommandUnit.vhd"/>
+        <Attr Name="ImportTime" Val="1747756195"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/ATM/Comparator16bit.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../HP/OneDrive/Desktop/ATM-master/ATM-master/ATM/Comparator16bit.vhd"/>
+        <Attr Name="ImportTime" Val="1747756195"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/ATM/CounterModulo4.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../HP/OneDrive/Desktop/ATM-master/ATM-master/ATM/CounterModulo4.vhd"/>
+        <Attr Name="ImportTime" Val="1747756195"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/ATM/Debouncer.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../HP/OneDrive/Desktop/ATM-master/ATM-master/ATM/Debouncer.vhd"/>
+        <Attr Name="ImportTime" Val="1747756195"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/ATM/DigitReader.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../HP/OneDrive/Desktop/ATM-master/ATM-master/ATM/DigitReader.vhd"/>
+        <Attr Name="ImportTime" Val="1747756196"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/ATM/Dmux21_2bits.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../HP/OneDrive/Desktop/ATM-master/ATM-master/ATM/Dmux21_2bits.vhd"/>
+        <Attr Name="ImportTime" Val="1747756196"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/ATM/MagazieBancnote.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../HP/OneDrive/Desktop/ATM-master/ATM-master/ATM/MagazieBancnote.vhd"/>
+        <Attr Name="ImportTime" Val="1747756196"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/ATM/MoneyMemory.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../HP/OneDrive/Desktop/ATM-master/ATM-master/ATM/MoneyMemory.vhd"/>
+        <Attr Name="ImportTime" Val="1747756196"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/ATM/PinMemory.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../HP/OneDrive/Desktop/ATM-master/ATM-master/ATM/PinMemory.vhd"/>
+        <Attr Name="ImportTime" Val="1747756196"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/ATM/SumToBeExtracted.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../HP/OneDrive/Desktop/ATM-master/ATM-master/ATM/SumToBeExtracted.vhd"/>
+        <Attr Name="ImportTime" Val="1747756197"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/ATM/atm.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../HP/OneDrive/Desktop/ATM-master/ATM-master/ATM/atm.vhd"/>
+        <Attr Name="ImportTime" Val="1747756197"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/ATM/bcd_adder.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../HP/OneDrive/Desktop/ATM-master/ATM-master/ATM/bcd_adder.vhd"/>
+        <Attr Name="ImportTime" Val="1747756197"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/ATM/bcd_adder_digit.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../HP/OneDrive/Desktop/ATM-master/ATM-master/ATM/bcd_adder_digit.vhd"/>
+        <Attr Name="ImportTime" Val="1747756197"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/ATM/bcd_substractor.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../HP/OneDrive/Desktop/ATM-master/ATM-master/ATM/bcd_substractor.vhd"/>
+        <Attr Name="ImportTime" Val="1747756197"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/ATM/bcd_substractor_2digits.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../HP/OneDrive/Desktop/ATM-master/ATM-master/ATM/bcd_substractor_2digits.vhd"/>
+        <Attr Name="ImportTime" Val="1747756197"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/ATM/bcd_substractor_digit.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../HP/OneDrive/Desktop/ATM-master/ATM-master/ATM/bcd_substractor_digit.vhd"/>
+        <Attr Name="ImportTime" Val="1747756197"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/ATM/comparator1000.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../HP/OneDrive/Desktop/ATM-master/ATM-master/ATM/comparator1000.vhd"/>
+        <Attr Name="ImportTime" Val="1747756198"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/ATM/countermodulo10.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../HP/OneDrive/Desktop/ATM-master/ATM-master/ATM/countermodulo10.vhd"/>
+        <Attr Name="ImportTime" Val="1747756198"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/ATM/freqdivider.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../HP/OneDrive/Desktop/ATM-master/ATM-master/ATM/freqdivider.vhd"/>
+        <Attr Name="ImportTime" Val="1747756198"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/ATM/segment7.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../HP/OneDrive/Desktop/ATM-master/ATM-master/ATM/segment7.vhd"/>
+        <Attr Name="ImportTime" Val="1747756198"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/ATM/sumcomparator.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../HP/OneDrive/Desktop/ATM-master/ATM-master/ATM/sumcomparator.vhd"/>
+        <Attr Name="ImportTime" Val="1747756198"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/ATM/Interface.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../HP/OneDrive/Desktop/ATM-master/ATM-master/ATM/Interface.vhd"/>
+        <Attr Name="ImportTime" Val="1747756196"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/bd/design_1/design_1.bd">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="DesignMode" Val="RTL"/>
+      <Option Name="TopModule" Val="Interface"/>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1" RelGenDir="$PGENDIR/constrs_1">
+    <Filter Type="Constrs"/>
+    <File Path="$PSRCDIR/constrs_1/imports/ATM-master/Basys3_Master.xdc">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../HP/OneDrive/Desktop/ATM-master/ATM-master/Basys3_Master.xdc"/>
+        <Attr Name="ImportTime" Val="1747756194"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="ConstrsType" Val="XDC"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="utils" Type="Utils" RelSrcDir="$PSRCDIR/utils_1" RelGenDir="$PGENDIR/utils_1">
+    <Filter Type="Utils"/>
+    <File Path="$PSRCDIR/utils_1/imports/synth_1/Interface.dcp">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedInSteps" Val="synth_1"/>
+        <Attr Name="AutoDcp" Val="1"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2024"/>
+    <Step Id="synth_design"/>
+  </Strategy>
+</GenRun>

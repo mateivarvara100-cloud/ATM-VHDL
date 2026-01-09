@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Sat Jul 19 19:15:43 2025
+# Process ID         : 1900
+# Current directory  : C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.runs/synth_1
+# Command line       : vivado.exe -log Interface.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source Interface.tcl
+# Log file           : C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.runs/synth_1/Interface.vds
+# Journal file       : C:/Users/Vrv.Matei/Desktop/proiectneb/proiectbun/project_test3/project_test3.runs/synth_1\vivado.jou
+# Running On         : DESKTOP-HU4E9UB
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26100
+# Processor Detail   : 12th Gen Intel(R) Core(TM) i5-12450H
+# CPU Frequency      : 2496 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 12
+# Host memory        : 16891 MB
+# Swap memory        : 3623 MB
+# Total Virtual      : 20515 MB
+# Available Virtual  : 6988 MB
+#-----------------------------------------------------------
+source Interface.tcl -notrace
